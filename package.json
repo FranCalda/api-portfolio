@@ -1,0 +1,27 @@
+{
+  "name": "api-portfolio",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Creacion API para consumo Proyecto",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FranCalda/api-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+
+  "bugs": {
+    "url": "https://github.com/FranCalda/api-portfolio/issues"
+  },
+  "homepage": "https://github.com/FranCalda/api-portfolio#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
